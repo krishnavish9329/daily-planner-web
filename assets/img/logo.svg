@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Krishnu Dairy logo">
+  <title>Krishnu Dairy</title>
+  <desc>Minimal milk drop mark</desc>
+  <path d="M32 4C32 4 52 24 52 38C52 50.1503 42.1503 60 30 60C17.8497 60 8 50.1503 8 38C8 24 32 4 32 4Z" fill="#0EA5A0"/>
+  <circle cx="39" cy="28" r="7" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="26" cy="46" r="3" fill="#FFFFFF" opacity="0.18"/>
+</svg>
+
